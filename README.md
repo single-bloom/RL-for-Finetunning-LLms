@@ -1,4 +1,4 @@
-# 🧪 LLM-Toxicity-Mitigation
+# LLM-Toxicity-Mitigation using RL alignment
 
 This repository contains the full implementation for our project on mitigating toxicity in large language models (LLMs) using three alignment methods: **Supervised Fine-Tuning (SFT)**, **Proximal Policy Optimization (PPO)**, and **Direct Preference Optimization (DPO)**. The project uses the [TinyLlama-1.1B](https://huggingface.co/csarron/TinyLlama-1.1B-Chat-v1.0) model and evaluates its performance on toxic prompts after training with each method.
 
@@ -31,9 +31,6 @@ We rely on the [`unalignment/toxic-dpo-v0.2`](https://huggingface.co/datasets/un
 
 ---
 
-## 🛠 Installation
-
 Make sure to use Python 3.10+ and install dependencies via:
-
 ```bash
 pip install -r requirements.txt
